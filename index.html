@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jackson T. Veiga | Pesquisador</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-bg': '#111827',
+                        'dark-card': '#1F2937',
+                        'text-primary': '#F3F4F6',
+                        'text-secondary': '#9CA3AF',
+                        'accent': '#38BDF8', // Sky blue for links and highlights
+                        'border-subtle': '#374151',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Lora', 'serif'],
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        ::selection {
+            background-color: #38BDF8;
+            color: #111827;
+        }
+    </style>
+</head>
+<body class="bg-dark-bg font-sans text-text-primary">
+
+    <div class="container mx-auto max-w-6xl px-6 py-12 md:py-24">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+            
+            <!-- Sidebar / Profile Section -->
+            <aside class="md:col-span-4 md:sticky md:top-24 self-start">
+                <div class="bg-dark-card p-8 rounded-lg border border-border-subtle shadow-lg">
+                    <img src="https://via.placeholder.com/150/1F2937/9CA3AF?text=JTV" alt="Foto de perfil" class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-dark-bg object-cover">
+                    <h1 class="text-3xl font-serif font-bold text-center mb-2">Jackson T. Veiga</h1>
+                    <p class="text-center text-accent font-medium mb-6">Engenheiro & Pesquisador em Sistemas Aeroespaciais</p>
+                    
+                    <div class="text-sm text-text-secondary space-y-4 mb-8">
+                        <p>Pesquisador no Instituto Tecnológico de Aeronáutica (ITA) e no Instituto de Estudos Avançados (IEAv), focado em sistemas autônomos, segurança adaptativa e soberania territorial.</p>
+                        <p>Doutorando em Engenharia Eletrônica e Computação pelo ITA, Mestre em Engenharia Mecânica pela USP.</p>
+                    </div>
+
+                    <div class="flex justify-center space-x-4 mb-8">
+                        <a href="http://lattes.cnpq.br/8939850014070884" target="_blank" class="text-text-secondary hover:text-accent transition-colors">Lattes</a>
+                        <a href="https://github.com/JtveigaIta" target="_blank" class="text-text-secondary hover:text-accent transition-colors">GitHub</a>
+                        <a href="https://www.researchgate.net/profile/Jackson-Veiga" target="_blank" class="text-text-secondary hover:text-accent transition-colors">ResearchGate</a>
+                    </div>
+
+                    <div class="border-t border-border-subtle pt-6">
+                        <h3 class="font-semibold text-text-primary mb-3">Contato</h3>
+                        <p class="text-sm text-text-secondary">São José dos Campos, SP · Brasil</p>
+                        <a href="mailto:contato@lumisaerospace.com" class="text-sm text-accent hover:underline">contato@lumisaerospace.com</a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="md:col-span-8 space-y-16">
+                
+                <!-- About Section -->
+                <section id="about">
+                    <h2 class="text-2xl font-serif font-semibold border-b border-border-subtle pb-4 mb-6">Sobre</h2>
+                    <div class="text-text-secondary space-y-4">
+                        <p>Minha pesquisa explora a interseção entre inteligência artificial, sistemas multiagentes e segurança de sistemas complexos. Atualmente desenvolvo o <strong class="text-text-primary">MIRF Framework</strong> (Módulo para Injeção e Falhas Reativas com Sistemas Multiagentes) e detenho a propriedade intelectual do <strong class="text-text-primary">MRCF</strong> (Mission Replanning and Control Framework), tecnologias voltadas para a gestão de tráfego aéreo não tripulado (UTM) e operações de defesa.</p>
+                        <p>Com uma trajetória que une a engenharia industrial e a pesquisa acadêmica de ponta, busco desenvolver soluções tecnológicas que promovam a resiliência, a soberania nacional e a regeneração socioambiental.</p>
+                    </div>
+                </section>
+
+                <!-- Research Interests -->
+                <section id="research">
+                    <h2 class="text-2xl font-serif font-semibold border-b border-border-subtle pb-4 mb-6">Áreas de Interesse</h2>
+                    <ul class="space-y-3 text-text-secondary">
+                        <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>Sistemas Autônomos e Multiagentes</li>
+                        <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>Segurança Adaptativa e Tolerância a Falhas (MIRF, MRCF)</li>
+                        <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>Gerenciamento de Tráfego Aéreo Não Tripulado (UTM/BVLOS)</li>
+                        <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>Inteligência Artificial e Aprendizado por Reforço (DAA/PPO)</li>
+                        <li class="flex items-start"><svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>Tecnologias Regenerativas e Soberania Territorial</li>
+                    </ul>
+                </section>
+
+                <!-- Selected Publications -->
+                <section id="publications">
+                    <h2 class="text-2xl font-serif font-semibold border-b border-border-subtle pb-4 mb-6">Publicações Selecionadas</h2>
+                    <div class="space-y-6">
+                        <!-- Publication Item -->
+                        <div class="group">
+                            <h3 class="font-semibold text-text-primary group-hover:text-accent transition-colors"><a href="https://doi.org/10.1590/jatm.v18.2026" target="_blank">Systematic review of fault tolerance and regulatory governance in complex UTM environments: the MIRF framework for resilient UTM operations</a></h3>
+                            <p class="text-sm text-text-secondary mt-1">JATM · 2026</p>
+                            <p class="text-sm text-text-secondary mt-2">Veiga, J. T.; Marques, J. C.; Ribeiro, C. H. C.</p>
+                        </div>
+                        <div class="group">
+                            <h3 class="font-semibold text-text-primary group-hover:text-accent transition-colors"><a href="#" target="_blank">Mission Replanning and Control Framework (MRCF): A Strategic Architecture for BVLOS Operations in UTM Environments</a></h3>
+                            <p class="text-sm text-text-secondary mt-1">Aerospace Science and Technology (Elsevier) · Submetido 2026</p>
+                            <p class="text-sm text-text-secondary mt-2">Veiga, J. T.; Gonçalves, G. S.; Marques, J. C.</p>
+                        </div>
+                        <div class="group">
+                            <h3 class="font-semibold text-text-primary group-hover:text-accent transition-colors"><a href="#" target="_blank">Governance in Complex UTM Environments: The MIRF Framework</a></h3>
+                            <p class="text-sm text-text-secondary mt-1">WCTE · 2026</p>
+                            <p class="text-sm text-text-secondary mt-2">Veiga, J. T.; Marques, J. C.; Ribeiro, C. H. C. (p. 44-52)</p>
+                        </div>
+                         <div class="group">
+                            <h3 class="font-semibold text-text-primary group-hover:text-accent transition-colors"><a href="https://doi.org/10.13140/RG.2.2.31801.33124" target="_blank">Mecanismos Detected and Avoid (DAA) para Veículos não Tripulados: Uma Abordagem em Ambientes UTM</a></h3>
+                            <p class="text-sm text-text-secondary mt-1">XXVIII SIGE · 2026</p>
+                            <p class="text-sm text-text-secondary mt-2">Gonçalves, G. S.; Veiga, J. T.; Marques, J. C.; et al. (Pôster)</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Experience -->
+                <section id="experience">
+                    <h2 class="text-2xl font-serif font-semibold border-b border-border-subtle pb-4 mb-6">Experiência em Pesquisa & Desenvolvimento</h2>
+                    <div class="space-y-8">
+                        <!-- Experience Item -->
+                        <div>
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-semibold text-text-primary">Pesquisador / Coordenador de Projetos</h3>
+                                <span class="text-sm text-text-secondary font-mono">2023 - Atual</span>
+                            </div>
+                            <p class="text-sm text-accent mt-1">Instituto Tecnológico de Aeronáutica (ITA) · Instituto de Estudos Avançados (IEAv)</p>
+                            <ul class="list-disc list-inside text-text-secondary text-sm mt-2 space-y-1">
+                                <li>Desenvolvimento dos frameworks MIRF e MRCF para segurança e replanejamento de missões em ambientes UTM.</li>
+                                <li>Coordenação do projeto "Avanços da Aviação do Amanhã - Etapa 01" para o DECEA.</li>
+                                <li>Pesquisador FullStack no projeto ASA (Ambiente de Simulação Aeroespacial) para a FAB.</li>
+                                <li>Participação no projeto VERITAS / QEMULA (DLR), no processamento de imagens espectrográficas.</li>
+                            </ul>
+                        </div>
+                        <!-- Experience Item -->
+                        <div>
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-semibold text-text-primary">Engenheiro de Projetos & Coordenador de Inovação</h3>
+                                <span class="text-sm text-text-secondary font-mono">2011 - 2020</span>
+                            </div>
+                            <p class="text-sm text-accent mt-1">Murrelektronik do Brasil</p>
+                             <ul class="list-disc list-inside text-text-secondary text-sm mt-2 space-y-1">
+                                <li>Liderança da equipe de Tecnologia e Inovação com foco em IA e métodos ágeis.</li>
+                                <li>Gestão de projetos de engenharia para os setores de portos e mineração (VALE).</li>
+                                <li>Desenvolvimento de novos produtos (CUBEPA) e padronização de processos de fornecimento.</li>
+                                <li>Responsável por certificações ISO-9001:2015 e treinamentos técnicos.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Education -->
+                <section id="education">
+                    <h2 class="text-2xl font-serif font-semibold border-b border-border-subtle pb-4 mb-6">Formação Acadêmica</h2>
+                    <div class="space-y-6 text-text-secondary">
+                        <div>
+                            <h3 class="font-semibold text-text-primary">Doutorado em Engenharia Eletrônica e Computação</h3>
+                            <p class="text-sm">Instituto Tecnológico de Aeronáutica (ITA) · 2023 - Atual</p>
+                            <p class="text-sm mt-1">Título: Flight Control and Fault Tolerant Engine in UTM Through Deep Learning</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-text-primary">Mestrado em Engenharia Mecânica</h3>
+                            <p class="text-sm">Universidade de São Paulo (USP) · 2018 - 2022</p>
+                             <p class="text-sm mt-1">Título: Proposta de um método para o controle de coalizão de recursos virtuais baseado em multi-agentes no contexto I4.0</p>
+                        </div>
+                         <div>
+                            <h3 class="font-semibold text-text-primary">Graduação em Engenharia Elétrica</h3>
+                            <p class="text-sm">Universidade São Judas Tadeu (USJT) · 2011 - 2017</p>
+                        </div>
+                    </div>
+                </section>
+
+                 <!-- Links -->
+                <section id="links">
+                    <h2 class="text-2xl font-serif font-semibold border-b border-border-subtle pb-4 mb-6">Links</h2>
+                     <div class="grid grid-cols-2 gap-4 text-sm">
+                        <a href="http://lattes.cnpq.br/8939850014070884" target="_blank" class="text-accent hover:underline">Currículo Lattes</a>
+                        <a href="https://www.researchgate.net/profile/Jackson-Veiga" target="_blank" class="text-accent hover:underline">ResearchGate</a>
+                        <a href="https://github.com/JtveigaIta" target="_blank" class="text-accent hover:underline">GitHub</a>
+                        <a href="https://jtveigaita.github.io/wiki/" target="_blank" class="text-accent hover:underline">Wiki MRCF</a>
+                        <a href="https://medium.com/@jackson.veiga.101422" target="_blank" class="text-accent hover:underline">Medium</a>
+                        <a href="https://www.udemy.com/course/planar-sim-uas-utm/" target="_blank" class="text-accent hover:underline">Curso PlaNAR (Udemy)</a>
+                    </div>
+                </section>
+
+                <footer class="text-center text-sm text-gray-500 pt-12 border-t border-border-subtle">
+                    <p>&copy; 2026 Jackson T. Veiga. Todos os direitos reservados.</p>
+                </footer>
+
+            </main>
+        </div>
+    </div>
+</body>
+</html>
